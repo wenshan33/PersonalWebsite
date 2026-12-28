@@ -196,3 +196,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
     gap: 0.25rem;
   }
 }
+
+/* Adjust blog listing descriptions */
+.listing-description {
+  line-height: 1.3;
+  font-size: 0.9rem;
+}
