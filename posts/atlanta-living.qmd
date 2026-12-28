@@ -6,29 +6,21 @@ toc: true
 toc-title: "On this page"
 ---
 
-Most of the information here can be easily found using AI
-or other online resources. The purpose of this post is
-simply to remind you of things you might need to take care
-of or explore but haven't thought of yet. If anything here
-contradicts more up-to-date or reliable sources, please
-disregard it. :)
+Most of the information here can easily be found using AI or other online resources. The purpose of this post is simply to bring to your attention things you may need to take care of or explore but haven't thought of yet. I encourage you to use this post as a starting point and consult additional resources for more comprehensive and up-to-date information.
 
-## Housing and apartment hunting
+## Apartment hunting
 
-- **Location:** Living near the Atlanta BeltLine can be nice,
-  although rent may be on the higher side. Midtown and
-  Buckhead are also popular areas to live in.
+- **Location and apartment brands:** Some popular areas to consider include neighborhoods along the BeltLine, Midtown, Buckhead, Decatur, Inman Park, Candler Park, and areas in Cobb County (which generally has a lower sales tax rate than the City of Atlanta). Some apartment brands operate across multiple states, such as Cortland, MAA, Camden, and AMLI, while others are more locally based, such as Walton. Apartment communities under the same brand may share certain features and management practices, there can also be differences between individual communities. Check Google reviews and other online ratings, but every apartment community has some negative reviews.
 
-- **Timing:** Summer tends to be a peak moving season,
-  so apartment rents may be higher during this time.
+- **Timing:** Summer tends to be the peak moving season, so apartment rents may be higher during this time.
 
-- **Lease renewal:** Many apartment communities increase
-  rent when you renew your lease. This is something to
-  keep in mind when budgeting for longer-term housing.
+- **Lease renewal:** Many apartment communities increase rent when you renew your lease. This is something to keep in mind when budgeting for longer-term housing.
 
-- **Internet access:** If you need temporary internet access
-  before setting up your home internet, public libraries
-  generally offer free Wi-Fi.
+- **Internet access:** If you need temporary internet access before setting up your home internet, public libraries generally offer free Wi-Fi.
+
+- **Promotions and discounts:** Before signing a lease, check for available promotions and discounts, such as move-in specials, referral bonuses, and preferred employer discounts.
+
+- **Commute:** Google Maps may underestimate driving times when traffic is particularly heavy. Traffic in Atlanta can get especially bad during rush hour, in adverse weather conditions, or around major events.
 
 ## Grocery shopping
 Georgia has a lot of fresh produce, and there are many farmers
@@ -75,6 +67,8 @@ need to take care of the following:
 - **Annual renewal:** Your vehicle registration generally
   needs to be renewed every year by your birthday. You may
   also need an annual emissions test.
+  
+ - **Vehicle inspection and maintenance::** Before scheduling routine maintenance or repairs, check for available promotions and discounts. Some service providers offer discounts through Costco or AAA memberships, student discounts, or seasonal promotions. It may also be worth comparing prices across dealerships and independent auto repair shops. 
   
 ## Healthcare
 
