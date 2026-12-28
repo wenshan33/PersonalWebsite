@@ -44,10 +44,25 @@ Georgia State University
 ## News
 
 ::: {.news-item}
+[January 2027]{.news-date}
+
+::: {.news-description}
+I will begin teaching Fundamentals of Biostatistics I in Spring 2027.
+:::
+
+::: {.news-item}
+[December 2026]{.news-date}
+
+::: {.news-description}
+I began serving as an Associate Editor for the Journal of Survey Statistics and Methodology.
+:::
+:::
+
+::: {.news-item}
 [November 2026]{.news-date}
 
 ::: {.news-description}
-I will present two posters at the Gerontological Society of America’s Annual Scientific Meeting.
+I presented two posters at the Gerontological Society of America’s Annual Scientific Meeting.
 :::
 :::
 
