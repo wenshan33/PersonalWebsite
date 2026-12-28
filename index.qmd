@@ -49,6 +49,7 @@ Georgia State University
 ::: {.news-description}
 I will begin teaching Fundamentals of Biostatistics I in Spring 2027.
 :::
+:::
 
 ::: {.news-item}
 [December 2026]{.news-date}
