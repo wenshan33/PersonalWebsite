@@ -4,14 +4,19 @@ project:
   render:
     - index.qmd
     - research.qmd
+    - publications.qmd
     - teaching.qmd
+    - random.qmd
+    - posts/*.qmd
+    - cv.qmd
   resources:
     - assets/
 
 website:
   title: "Wenshan Yu （喻文姗）"
   description: "Wenshan Yu — Biostatistics, Georgia State University. Data integration, causal inference, and population health."
-  site-url: https://wenshan33.github.io
+  # VERIFY: add site-url after choosing your GitHub repository.
+  # site-url: https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
   navbar:
     background: light
     collapse-below: md
@@ -22,8 +27,8 @@ website:
         text: Research
       - href: teaching.qmd
         text: Teaching
-      #- href: random.qmd
-      #  text: Miscellany
+      - href: random.qmd
+        text: Miscellany
   page-footer:
     left: "Wenshan Yu · Biostatistics"
     right: "Georgia State University"
